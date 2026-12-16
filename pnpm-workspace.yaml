@@ -118,7 +118,7 @@ strictSsl: true
 # Details: This is the control-plane engine-gate surface, not a blanket equality
 # target for every package-local runtime contract.
 # Example: A dependency that requires Node 27 is rejected by the root policy.
-nodeVersion: 26.10.0
+nodeVersion: 26.13.1
 
 # `engineStrict`
 # Simple: Makes engine checks hard instead of advisory.
@@ -131,7 +131,7 @@ engineStrict: true
 # Simple: Aborts if the running pnpm version does not match exactly.
 # Details: The Fortress posture is `error`, not `download`. The toolchain must
 # be pre-provisioned and approved.
-# Example: pnpm `12.5.0` is blocked against a repo with `12.5.1`.
+# Example: pnpm `12.5.0` is blocked against a repo with `12.29.0`.
 pmOnFail: error
 
 # `runtimeOnFail`
